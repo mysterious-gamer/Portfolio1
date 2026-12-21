@@ -1,0 +1,241 @@
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Portfolio</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="176-repaired.jpg" type="image/x-icon">
+    <meta name="robots" content="noindex">
+    <meta name="viewport"  content="width=device-width, initial-scale=1">
+    
+    @media (max-width: 576px) {
+        .big { font-size: 1.5rem; }
+    }
+</head>
+
+<body data-spy="scroll" data-target="#nav" data-offset="90">
+    <nav id="nav" class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#home">Aashish</a>
+            <button class="navbar-toggler" data-toggle="collapse" data-targets="#links" aria-lable="Toggle navigation">
+                <span class="navbar-toggle-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="links">
+                <ul class="navbar-nav ml-auto align-items-lg-center">
+                    <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#journey">Journey</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                    <li class="nav-item"><button id="themeBtn" class="theme-btn ml-lg-3">Dark</button></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <header id="home">
+            <div class="container pt-5">
+                <div class="row align-items-end">
+                    <div class="col-lg-7 mb-5 pb-lg-5">
+                        <p id="greeting" class="label">Welcome to my Portfolio!</p>
+                        <h1 class="mb-4">I am Aashish. I build games, apps and sites that fix <span class="hl">real
+                                problems</span></h1>
+                        <p class="lead mb-4">Student developer in Class 8. I started with Scratch blocks and now write
+                            JavaScript. Right now I am building a recipe page.</p>
+                        <a class="btn btn-primary mr-2 mb-2" href="#projects">See my work</a><a
+                            class="btn btn-outline-primary mb-2" href="#contact">Say Hi</a>
+                    </div>
+                    <div class="col-lg-5">
+                        <img src="portrait.png" class="img-fluid" alt="picture of me">
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <section id="about" class="py-5">
+            <div class="container">
+                <h2 class="mb-4">About Me</h2>
+                <p class="lead mb-4">I am a passionate student developer in Class 8, currently learning JavaScript and
+                    building cool projects.</p>
+                <p>Fun Fact: <span><br>I can use redstone in minecraft.</span></p>
+            </div>
+        </section>
+
+        <section id="journey" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4 ">
+                    <div class="col-md-3 mb-3">
+                        <div class="label">My Journey</div>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-4">How I Got Here</h2>
+                        <ol class="timeline list-unstyled">
+                            <li>
+                                <p class="label mb-1">Step 1</p>
+                                <h5>Scratch</h5>
+                                <p>Snapped together block to make a packman game.</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 2</p>
+                                <h5>App Inventor</h5>
+                                <p>Made an app with a Signup and Login feature.</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 3</p>
+                                <h5>HTML and CSS</h5>
+                                <p>Started making webpages with designs.</p>
+                            </li>
+                            <li>
+                                <p class="label mb-1">Step 4</p>
+                                <h5>JavaScript</h5>
+                                <p>Started learning JavaScript to add interactivity to webpages.</p>
+                            </li>
+                        </ol>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="projects" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3">
+                        <p class="label">Projects</p>
+                    </div>
+                    <div class="col-md-9">
+                        <h2 class="mb-2">Things I have built</h2>
+                        <div id="filters" class="mb-4">
+                            <button class="active" onclick="filterProjects('all', this)">All</button>
+                            <button onclick="filterProjects('scratch', this)">Scratch</button>
+                            <button onclick="filterProjects('appinventor', this)">App Inventor</button>
+                            <button onclick="filterProjects('web', this)">Web</button>
+                        </div>
+                        <div id="grid" class="row filter-all">
+                            <div class="col-md-6 mb-5 project scratch">
+                                <img src="pacman.jpg" class="img-fluid mb-3" alt="Image of the Pacman game"
+                                    loading="lazy">
+                                <p class="label mb-1">Game &middot; Scratch</p>
+                                <h5>Pacman</h5>
+
+                                <p>Problem: I was bored Fix: a Pacman maze where pills add to my score and three ghosts
+                                    cost me lives. Result: my whole class plays it.</p>
+
+                                <buttton class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Use arrow keys to move packman and collect pills while running from ghosts.">
+                                    Read More</buttton>
+                            </div>
+
+                            <div class="col-md-6 mb-5 project appinventor">
+                                <img src="healthy-choice.jpg" class="img-fluid mb-3"
+                                    alt="Image of the Healthy Choices app" loading="lazy">
+                                <p class="label mb-1">App &middot; MIT App Inventor</p>
+                                <h5>Healthy Choice App</h5>
+
+                                <p>Problem: I wanted people to eat healthy. Fix: I built an app to help people make
+                                    better food choices. Result: my whole class uses it.</p>
+
+                                <buttton class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Use this app to help you pick healthier food options.">Read More
+                                </buttton>
+                            </div>
+
+                            <div class="col-md-6 mb-5 project web">
+                                <img src="animal-safari.jpg" class="img-fluid mb-3"
+                                    alt="Image of the Animal Safari webpage" loading="lazy">
+                                <p class="label mb-1">Page &middot; HTML, CSS, JavaScript</p>
+                                <h5>My Animal Safari</h5>
+
+                                <p>Problem: People don't know about the amazing animals in the wild. Fix: I created
+                                    an interactive webpage to showcase these incredible creatures. Result: my whole
+                                    class uses it.</p>
+
+                                <buttton class="link-btn" data-toggle="modal" data-target="#modal"
+                                    onclick="showDetails(this)"
+                                    data-desc="Use this interactive webpage to learn about amazing animals in the wild.">
+                                    Read More</buttton>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5">
+            <div class="container">
+                <div class="row rule pt-4">
+                    <div class="col-md-3 mb-3"><p class="lable">Contact</p></div>
+                    <div class="col-md-9">
+                        <h2 class="mb-3">Say Hello</h2>
+                        <p class="mb-4">Want to ask a question or share an idea? <strong>How it works:</strong> 1. Fill in the form. 2. Press Send message. 3.
+                        Your email app opens with your message ready. Press send there and it reaches me. This page never stores what you type</p>
+                        <form id="form" class="col-lg-8 px-0">
+                            <div class="form-group">
+                                <lable for="name" class="lable">Name</lable>
+                                <input class="form-control" id="name">
+                                <div class="invalid-feedback">Enter atleast 2 letters.</div>
+                            </div>
+                            <div class="form-group">
+                                <lable for="email" class="lable">Email</lable>
+                                <input class="form-control" id="email">
+                                <div class="invalid-feedback">Enter a valid email address.</div>
+                            </div>
+                            <div class="form-group">
+                                <lable for="message" class="lable">Message</lable>
+                               <textarea class="form-control" id="message" rows="3"></textarea>
+                                <div class="invalid-feedback">Enter atleast 10 characters.</div>
+                            </div>
+                            <button class="btn btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- footer -->
+    <footer class="py-4 text-center">&copy; <span id="year"></span> Aashish. Built with HTML, CSS, Bootstrap and
+        JavaScript.
+    </footer>
+
+    <!-- modal, filled by script.js -->
+
+    <div class="modal fade" id="modal" tabindex="-1" role="dialog" aria-labelledby="modalTitle" aria-hidden="true">
+
+        <div class="modal-dialog modal-dialog-centered" role="document">
+            <div class="modal-content">
+
+                <div class="modal-header">
+
+                    <h5 class="modal-title" id="modalTitle"></h5>
+
+                    <button type="button" class="close" data-dismiss="modal" aria-label="Close"><span
+                            aria-hidden="true">&times;</span></button>
+
+                </div>
+
+                <div class="modal-body">
+
+                    <img id="modalImg" class="img-fluid mb-3" alt="">
+
+                    <p id="modalDesc" class="mb-0"></p>
+
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@4.6.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
