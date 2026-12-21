@@ -239,3 +239,7 @@ body.dark .navbar-toggler-icon {
     border-color: var(--orange);
     box-shadow: 0 0 0 3px rgb(67, 255, 214);
 }
+
+@media (max-width: 576px) {
+        .big { font-size: 1.5rem; }
+    }
